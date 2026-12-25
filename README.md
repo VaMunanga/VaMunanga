@@ -6,6 +6,8 @@
 
 Computer Science student · Founder of Tengai · Zimbabwe
 
+Building toward backend-engineering internship readiness by August 2027.
+
 *Build with purpose. Engineer for reliability. Learn by shipping.*
 
 [![Engineering lab](https://img.shields.io/badge/Engineering_Lab-0D9488?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VaMunanga/systems-engineering-lab)
@@ -26,6 +28,7 @@ My work sits at the intersection of software engineering, product development an
 | Project | What I'm building or exploring |
 | :--- | :--- |
 | **Tengai** | A WhatsApp-first campus food pre-ordering product, designed to reduce queues and uncertainty for students and simplify order handling for vendors. Piloted with real users; core source code is private. |
+| **HotspotOS** | A mobile-first management layer for small paid Wi-Fi operators (rejected-voucher recovery, payment checks, named change owed). Private source; public demo uses labelled sample data: https://vamunanga.github.io/hotspotos-demo/ |
 | [**Systems Engineering Lab**](https://github.com/VaMunanga/systems-engineering-lab) | A hands-on engineering journal covering APIs, databases, networking, backend architecture and software reliability. Includes experiments for a musician marketplace. |
 | [**Chiedza Capital Intelligence**](https://github.com/VaMunanga/Chiedza-Capital-Inttelligence) | A development prototype exploring financial intelligence for Zimbabwe's ZSE and VFEX markets through data processing, dashboards and AI-assisted insights. Not a live market feed. |
 | [**Data Cleaning Exercises**](https://github.com/VaMunanga/data-cleaning-exercises) | Practical data preparation and missing-value handling with Python and pandas. |
